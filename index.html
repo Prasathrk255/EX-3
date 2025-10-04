@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sports Dashboard - Plain HTML + CSS</title>
+  <style>
+    /* Basic reset */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Arial, Helvetica, sans-serif;background:#f4f7fb;color:#111}
+
+    /* Layout */
+    header{background:#0b3b6f;color:#fff;padding:18px}
+    header h1{margin:0;font-size:20px}
+    nav ul{list-style:none;margin:8px 0 0;padding:0;display:flex;gap:12px}
+    nav a{color:#d7e7ff;text-decoration:none;padding:6px 8px;border-radius:6px}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+
+    main{max-width:1000px;margin:20px auto;padding:0 16px}
+    section{background:#fff;border:1px solid #e3e8ef;border-radius:10px;padding:14px;margin-bottom:14px}
+    h2{margin:0 0 10px;font-size:16px}
+
+    /* Live scores list */
+    #live-scores ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+    #live-scores li{padding:10px;border-radius:8px;background:linear-gradient(90deg,#ffffff,#f7fbff);border:1px solid #eef4fb}
+
+    /* Tables */
+    table{width:100%;border-collapse:collapse}
+    th,td{padding:8px;text-align:left;border-bottom:1px solid #eef4fb;font-size:14px}
+    thead th{background:#f1f6fb}
+
+    /* Standings */
+    .standings table tbody tr:nth-child(odd){background:#fbfdff}
+
+    /* Players list */
+    ol{margin:0 0 0 18px;padding:0}
+
+    /* Footer */
+    footer{max-width:1000px;margin:0 auto 30px;padding:10px 16px;color:#556; font-size:13px}
+
+    /* Responsive */
+    @media (max-width:600px){
+      nav ul{flex-wrap:wrap}
+      header{padding:12px}
+      main{margin:12px auto}
+      th,td{font-size:13px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sports Dashboard</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#fixtures">Fixtures</a></li>
+        <li><a href="#standings">Standings</a></li>
+        <li><a href="#players">Players</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="live-scores">
+      <h2>Live Scores</h2>
+      <ul>
+        <li>Barcelona 2 - 1 Real Madrid (Soccer) — HT</li>
+        <li>Golden State 101 - 98 Lakers (Basketball) — Q4 03:12</li>
+        <li>IND 243/6 (42.1) vs AUS (Cricket) — Day 2</li>
+      </ul>
+    </section>
+
+    <section id="fixtures">
+      <h2>Upcoming Fixtures</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Match</th>
+            <th>Competition</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2025-10-05</td>
+            <td>18:30</td>
+            <td>Man City vs Arsenal</td>
+            <td>Premier League</td>
+          </tr>
+          <tr>
+            <td>2025-10-06</td>
+            <td>20:00</td>
+            <td>India vs Australia</td>
+            <td>Test Series</td>
+          </tr>
+          <tr>
+            <td>2025-10-07</td>
+            <td>22:00</td>
+            <td>Heat vs Celtics</td>
+            <td>NBA</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="standings">
+      <h2>Sample League Standings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Team</th>
+            <th>Pts</th>
+            <th>P</th>
+            <th>W</th>
+            <th>L</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Barcelona</td>
+            <td>79</td>
+            <td>34</td>
+            <td>25</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Real Madrid</td>
+            <td>74</td>
+            <td>34</td>
+            <td>23</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Atletico</td>
+            <td>68</td>
+            <td>34</td>
+            <td>20</td>
+            <td>8</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="players">
+      <h2>Highlighted Players</h2>
+      <ol>
+        <li>Lionel Messi — Forward</li>
+        <li>Cristiano Ronaldo — Forward</li>
+        <li>LeBron James — Forward</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated: 2025-10-04</p>
+    <p>&copy; Sports Dashboard</p>
+  </footer>
+</body>
+</html>
